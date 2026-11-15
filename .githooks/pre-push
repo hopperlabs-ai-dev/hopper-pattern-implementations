@@ -1,3 +1,0 @@
-#!/bin/sh
-# Managed by hopper-gates (Gates Management). The hooks this replaced are in .githooks/archive/20261007T091914.
-exec "$(command -v hopper-gates-hook || printf '%s' "$HOME/.local/bin/hopper-gates-hook")" pre-push "$@"
