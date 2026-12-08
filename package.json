@@ -5,12 +5,15 @@
   "license": "Apache-2.0",
   "private": false,
   "type": "module",
-  "engines": { "node": ">=22.5.0" },
+  "engines": {
+    "node": ">=22.5.0"
+  },
   "scripts": {
     "build": "node scripts/build-release.mjs",
     "test": "node --test test/*.test.mjs",
     "demo": "node packages/demo-server/src/server.mjs",
     "quickstart": "node packages/cli/src/index.mjs quickstart",
-    "qualify": "node scripts/qualify.mjs"
+    "qualify": "node scripts/qualify.mjs",
+    "test:changed": "hopper-fast-test --changed --runner node"
   }
 }
